@@ -1,28 +1,28 @@
 class Rettui < Formula
   desc "Reticulum client for the terminal and the browser"
   homepage "https://github.com/zevaryx/rettui"
-  version "1.9.0"
+  version "1.10.0"
   license "AGPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/zevaryx/rettui/releases/download/v1.9.0/rettui-v1.9.0-aarch64-apple-darwin.tar.gz"
-      sha256 "692d02f3e4fb46988e188a8eaedfe96db437394c6daf4aeaddc74da2eb4efa7b"
+      url "https://github.com/zevaryx/rettui/releases/download/v1.10.0/rettui-v1.10.0-aarch64-apple-darwin.tar.gz"
+      sha256 "9c387d8e27857b25eae3e2be158fd2a28764d70adfe90eef760fb8d56c66efc9"
     end
     on_intel do
-      url "https://github.com/zevaryx/rettui/releases/download/v1.9.0/rettui-v1.9.0-x86_64-apple-darwin.tar.gz"
-      sha256 "5796809090c63331123e087d1d09ccaf5aeb46b0f178a8d878805ebdd26d7f8f"
+      url "https://github.com/zevaryx/rettui/releases/download/v1.10.0/rettui-v1.10.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e9a36dad614ad199db2f22b59c199ed42d729228226576419dbd444209ba1766"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zevaryx/rettui/releases/download/v1.9.0/rettui-v1.9.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "6a837b978fa3f1921638178ccbd8416f9f5706a7006bd6c5a4f102521493b764"
+      url "https://github.com/zevaryx/rettui/releases/download/v1.10.0/rettui-v1.10.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "67ce4e3817d36d4f180148eab5810b8d58840258998cfadd4b29aae04afe6f59"
     end
     on_intel do
-      url "https://github.com/zevaryx/rettui/releases/download/v1.9.0/rettui-v1.9.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "290fef0ee96d79d5ddee190198c9144d6a5b7ac9340390b0e324a6675b54b0cd"
+      url "https://github.com/zevaryx/rettui/releases/download/v1.10.0/rettui-v1.10.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a9f7d1429c2ef6c8b7c7d40d6b522058846870c80fb76bfa4d9e6b63bad3050d"
     end
   end
 
