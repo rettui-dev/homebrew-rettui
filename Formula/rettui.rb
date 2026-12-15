@@ -1,28 +1,28 @@
 class Rettui < Formula
   desc "Reticulum client for the terminal and the browser"
   homepage "https://github.com/rettui-dev/rettui"
-  version "2.1.2"
+  version "2.2.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/rettui-dev/rettui/releases/download/v2.1.2/rettui-v2.1.2-aarch64-apple-darwin.tar.gz"
-      sha256 "5f16c0ddcc5d74e5bd1de2bc701b77731b762962373c34d64a24eda620f0c223"
+      url "https://github.com/rettui-dev/rettui/releases/download/v2.2.0/rettui-v2.2.0-aarch64-apple-darwin.tar.gz"
+      sha256 "bf581834599c9f4731488dea2e0fd36fc30e8fb6b214c7db9d42dfc1cac42a3b"
     end
     on_intel do
-      url "https://github.com/rettui-dev/rettui/releases/download/v2.1.2/rettui-v2.1.2-x86_64-apple-darwin.tar.gz"
-      sha256 "f2e157814d33936ae8f46137be19547466b67f4a8a14ba8731e0826ffbfad9b5"
+      url "https://github.com/rettui-dev/rettui/releases/download/v2.2.0/rettui-v2.2.0-x86_64-apple-darwin.tar.gz"
+      sha256 "e59d1567ee190ab8939c67fb499a5c680bac9bf86178d17f584ed518584ed246"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/rettui-dev/rettui/releases/download/v2.1.2/rettui-v2.1.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "81ecaf5e0e6d867d060dc40983678bf32261df090bc770b92b3ab24807cce771"
+      url "https://github.com/rettui-dev/rettui/releases/download/v2.2.0/rettui-v2.2.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7ca1890d95cdf77c87c3d51ddd7c4c409679bf62ed83ec54512835a282074c99"
     end
     on_intel do
-      url "https://github.com/rettui-dev/rettui/releases/download/v2.1.2/rettui-v2.1.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "6365c5adcfbfb0ed4b27c14a9de9e5c82fee2aca6def5c5b8c8fc43dcabe3382"
+      url "https://github.com/rettui-dev/rettui/releases/download/v2.2.0/rettui-v2.2.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5bc3f2c90e4af29af9b5c7f444f40838ac086ef8f26c01dcc8b5f7d4bdb1ef29"
     end
   end
 
